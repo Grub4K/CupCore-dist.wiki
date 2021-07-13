@@ -17,6 +17,8 @@ Left-Control + P Toggle hitbox renderer platforms
 Left-Control + B Toggle dark background for hitbox renderer
 ```
 
+>Most of the Debug Info commands are from https://www.reddit.com/r/Cuphead/comments/75gnz9/mod_simple_debuginfo_mod/
+
 **Debug Console**
 
 ``` 
