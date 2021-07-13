@@ -1,7 +1,3 @@
-### Commands
-
-`Control + E Empty loadout`
-
 ## Debug Commands
 
 `Left-Control + Left-Alt + D Toggle debug mode`
