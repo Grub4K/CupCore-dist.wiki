@@ -24,7 +24,12 @@ Left-Control + B Toggle dark background for hitbox renderer
 ``` 
 ~ Open Debug Console
 0 Open scene selection
-3 Disable GUI
+1 Full Cards
+2 Add a Card
+3 Hide GUI
+4 Show FPS
+6 Add Coin
+7 Remove Coin
 8 10x Damage
 9 Infinite Health (Resets on each scene load)
 TAB Focus
